@@ -54,7 +54,7 @@ python-project-management-cli/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/stacyngari/python-project-management-cli-.git
 ```
 
 Move into the project directory:
